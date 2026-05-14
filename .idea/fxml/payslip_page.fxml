@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="800.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mavenproject3.payslipController">
+   <children>
+      <Pane layoutX="9.0" layoutY="572.0" prefHeight="221.0" prefWidth="491.0" style="-fx-background-color: green;">
+         <children>
+            <Label layoutX="43.0" layoutY="37.0" text="Total Netpay:" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="22.0" />
+               </font>
+            </Label>
+            <Label layoutX="103.0" layoutY="61.0" text="₱" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="44.0" />
+               </font>
+            </Label>
+            <Label layoutX="139.0" layoutY="61.0" text="total_netpay" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="44.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <Label layoutX="41.0" layoutY="79.0" prefHeight="30.0" prefWidth="444.0" text="Hello, Name">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="429.0" layoutY="32.0" text="Bravo Company">
+         <font>
+            <Font name="Century Gothic Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblExit" layoutX="938.0" layoutY="31.0" onMouseClicked="#handleExit" text="Exit">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="179.0" layoutY="285.0" prefHeight="25.0" prefWidth="226.0" text="basic_salary">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="70.0" layoutY="142.0" text="Status:">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="179.0" layoutY="142.0" text="status_label">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="70.0" layoutY="115.0" text="Employee ID:">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="179.0" layoutY="115.0" prefHeight="25.0" prefWidth="186.0" text="employee_id">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="71.0" layoutY="170.0" text="Total Hours:">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="193.0" text="Worked:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="215.0" text="Absent:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="238.0" text="Undertime:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="204.0" layoutY="193.0" text="worked_hours">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="204.0" layoutY="215.0" text="absent_hours">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="260.0" text="Overtime:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="203.0" layoutY="238.0" text="undertime_hours">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="203.0" layoutY="260.0" text="overtime_hours">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="72.0" layoutY="308.0" text="Additional:">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="329.0" text="Overtime:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="204.0" layoutY="329.0" text="overtime_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="71.0" layoutY="285.0" text="Basic Salary:">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="71.0" layoutY="349.0" text="Deductions:">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="370.0" text="Undertime:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="370.0" text="undertime_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="112.0" layoutY="414.0" text="Absences:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="391.0" text="Late:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="391.0" text="late_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="414.0" text="absence_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="112.0" layoutY="437.0" text="SSS:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="437.0" text="sss_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="460.0" text="Pagibig:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="460.0" text="pagibig_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="111.0" layoutY="485.0" text="Philhealth:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="486.0" text="philhealth_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="113.0" layoutY="508.0" text="W/Tax:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="206.0" layoutY="508.0" text="wtax_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="113.0" layoutY="531.0" text="Loans:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="531.0" text="loans_pay">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <TableView layoutX="508.0" layoutY="80.0" prefHeight="713.0" prefWidth="483.0">
+        <columns>
+          <TableColumn prefWidth="242.0" text="Time In" />
+          <TableColumn minWidth="0.0" prefWidth="240.0" text="Time Out" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
