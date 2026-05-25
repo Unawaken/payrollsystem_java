@@ -1,0 +1,28 @@
+/* The main box */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 2;
+}
+
+/* When you click/hover it */
+.combo-box:focused {
+    -fx-border-color: #3498db;
+    -fx-effect: dropshadow(three-pass-box, rgba(52, 152, 219, 0.2), 8, 0, 0, 0);
+}
+
+/* The actual dropdown list */
+.combo-box .list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 5;
+    -fx-border-color: #dcdde1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+
+/* The items inside the dropdown */
+.combo-box .list-cell:hover {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}

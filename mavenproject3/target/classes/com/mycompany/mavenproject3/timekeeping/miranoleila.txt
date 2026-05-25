@@ -1,0 +1,2 @@
+1 monday,07:30 AM,09:59 PM,1,May 2026
+2 tuesday,07:54 AM,---,1,May 2026

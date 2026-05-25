@@ -1,0 +1,25 @@
+1 monday,07:30 AM,07:30 AM,1,May 2026
+2 tuesday,07:30 AM,07:30 AM,1,May 2026
+3 wednesday,07:30 AM,07:30 AM,1,May 2026
+4 thursday,07:30 AM,07:30 AM,1,May 2026
+5 friday,07:30 AM,07:30 AM,1,May 2026
+6 saturday,07:30 AM,07:30 AM,1,May 2026
+8 monday,07:30 AM,07:30 AM,1,May 2026
+9 tuesday,07:30 AM,07:30 AM,1,May 2026
+10 wednesday,07:30 AM,07:30 AM,1,May 2026
+11 thursday,07:30 AM,07:30 AM,1,May 2026
+12 friday,07:30 AM,07:30 AM,1,May 2026
+13 saturday,07:30 AM,07:30 AM,1,May 2026
+15 monday,07:30 AM,07:30 AM,2,May 2026
+16 tuesday,07:30 AM,07:30 AM,2,May 2026
+17 wednesday,07:30 AM,07:30 AM,2,May 2026
+18 thursday,07:30 AM,07:30 AM,2,May 2026
+19 friday,07:30 AM,07:30 AM,2,May 2026
+20 saturday,07:30 AM,07:30 AM,2,May 2026
+22 monday,07:30 AM,07:30 AM,2,May 2026
+23 tuesday,07:30 AM,07:30 AM,2,May 2026
+24 wednesday,07:30 AM,07:30 AM,2,May 2026
+25 thursday,07:30 AM,07:30 AM,2,May 2026
+26 friday,07:30 AM,07:30 AM,2,May 2026
+27 saturday,07:30 AM,07:30 AM,2,May 2026
+1 monday,07:30 AM,---,1,June 2026

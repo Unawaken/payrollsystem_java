@@ -1,0 +1,10 @@
+2026-000001,Emman,De Luna,Male,01/01/2001,Brgy. Pala-Pala Dasmarinas Cavite,Regular,35000,1166.33,145.83,5
+2026-000002,Maria Clara,Santos,Female,08/14/1995,Block 4 Lot 12 Metrogate,Probationary,45000,2045.45,255.68,15
+2026-000003,Juan Carlos,Reyes,Male,11/03/1998,Flat 3B Cityhomes Dasmariñas,Contractual,32000,1454.55,181.82,12
+2026-000004,Leila Miranda,Alvarez,Female,04/22/2001,Phase 2 Orchard Estate,Probationary,25000,1136.36,142.05,0
+2026-000005,Ezekiel,San Miguel,Male,01/15/1993,143 Salitran Road,Part Time,60000,2727.27,340.91,18
+2026-000006,Princess,Gonzales,Female,09/30/1999,Villa Elena Subdivision,Regular,28000,1272.73,159.09,5
+2026-000007,Paquito,Alingog,Male,04/30/2021,Brgy. Sampaloc Dasmarinas City Cavite,Probationary,60000,2000,250,7
+2026-000008,Angelie,Indiano,Male,04/28/2021,Dasmarinas City Cavite,Regular,52000,2166.67,270.83,15.0
+2026-000009,Andrian,Ongca,Male,01/23/2007,Dasmarinas Cavite,Regular,35000,1458.33,182.29,15.0
+2026-000010,Leila,Mirano,Female,05/07/2015,Dasmarinas Cavite,Regular,35000,1458.33,182.29,15.0

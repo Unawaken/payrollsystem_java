@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="800.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mavenproject3.clientpagecontroller">
+   <children>
+      <TableView fx:id="attendanceTable" layoutX="311.0" layoutY="99.0" prefHeight="619.0" prefWidth="626.0">
+        <columns>
+          <TableColumn fx:id="colDay" prefWidth="96.0" text="Day" />
+            <TableColumn fx:id="colTimeIn" prefWidth="265.0" text="Time IN" />
+            <TableColumn fx:id="colTimeOut" prefWidth="264.0" text="Time OUT" />
+        </columns>
+      </TableView>
+      <Label layoutX="27.0" layoutY="28.0" prefHeight="29.0" prefWidth="47.0" text="Hello,">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="311.0" layoutY="739.0" mnemonicParsing="false" onAction="#handleTimeInSubmission" prefHeight="35.0" prefWidth="96.0" text="Time In">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label layoutX="906.0" layoutY="29.0" text="Log Out">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="828.0" layoutY="739.0" mnemonicParsing="false" onAction="#handleViewPayslip" text="View Payslip">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblClientName" layoutX="85.0" layoutY="29.0" text="Name">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="417.0" layoutY="739.0" mnemonicParsing="false" onAction="#handleTimeOutSubmission" prefHeight="35.0" prefWidth="96.0" text="Time Out">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="523.0" layoutY="739.0" mnemonicParsing="false" onAction="#handleLeaveSubmission" prefHeight="35.0" prefWidth="96.0" text="Leave">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <ListView fx:id="monthListView" layoutX="51.0" layoutY="142.0" prefHeight="292.0" prefWidth="200.0" />
+      <Label layoutX="145.0" layoutY="105.0" text="Month">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="134.0" layoutY="556.0" text="Time">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="comboPeriod" layoutX="186.0" layoutY="589.0" prefHeight="35.0" prefWidth="65.0" />
+      <ComboBox fx:id="comboMinute" layoutX="119.0" layoutY="589.0" prefHeight="35.0" prefWidth="65.0" />
+      <ComboBox fx:id="comboHour" layoutX="53.0" layoutY="589.0" prefHeight="35.0" prefWidth="65.0" />
+      <Button fx:id="btnAddTimeLog" layoutX="122.0" layoutY="638.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="58.0" text="Add">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnMonthAdd" layoutX="52.0" layoutY="100.0" mnemonicParsing="false" onAction="#handleManualMonthGeneration" prefHeight="35.0" prefWidth="52.0" text="Add" />
+      <Label layoutX="51.0" layoutY="467.0" text="Cut Off:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="radioCutoff1" layoutX="126.0" layoutY="467.0" mnemonicParsing="false" text="1">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="radioCutoff2" layoutX="179.0" layoutY="468.0" mnemonicParsing="false" text="2">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </RadioButton>
+   </children>
+</AnchorPane>
